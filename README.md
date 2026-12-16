@@ -13,3 +13,4 @@ including issues, branches, pull requests, and collaboration.
 2. Use a separate branch for each change.
 3. Submit changes through pull requests.
 4. Keep documentation clear and updated.
+
